@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const productionApiUrl = "https://lostandfoundapi-production.up.railway.app/api";
+const productionApiUrl = "https://lostandfoundapi-5g8t.onrender.com/api";
 
 // Vercel builds use this Railway API unless VITE_API_URL is explicitly set.
 export const API_BASE_URL = import.meta.env.VITE_API_URL || productionApiUrl;
